@@ -15,7 +15,7 @@ const FormEditUser = () => {
   useEffect(()=>{
     const getUserByID = async () => {
       try {
-        const response = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/users/${id}`);
+        const response = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/users/${id}`);
         setUuid(response.data.uuid);
         setNama(response.data.nama);
         setEmail(response.data.email);
@@ -40,7 +40,7 @@ const FormEditUser = () => {
       confPassword,
     };
     try {
-      const res = await axios.patch(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/users/${uuid}`, data);
+      const res = await axios.patch(` https://74fb-119-235-221-26.ngrok-free.app/users/${uuid}`, data);
       setMsg(res.data.msg);
       alert(res.data.msg);
       navigate('/users');

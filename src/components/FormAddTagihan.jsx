@@ -14,7 +14,7 @@ const FormAddTagihan = () => {
   const saveTagihan = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan', {
+      await axios.post(' https://74fb-119-235-221-26.ngrok-free.app/tagihan', {
         tahun_ajaran: tahun_ajaran,
         nama_tagihan: nama_tagihan,
         nominal: nominal,

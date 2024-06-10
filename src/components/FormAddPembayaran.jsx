@@ -21,7 +21,7 @@ const FormAddPembayaran = () => {
     const fetchTagihanData = async () => {
       
       try {
-        const res = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan/${id}`);
+        const res = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/tagihan/${id}`);
         const tagihanData = res.data;
 
         if (tagihanData) {
@@ -41,7 +41,7 @@ const FormAddPembayaran = () => {
 
   const cekdata = async () => {
     try {
-      const res = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/siswa`)
+      const res = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/siswa`)
       console.log(res)
       
       if(res.data === null){
@@ -65,7 +65,7 @@ const FormAddPembayaran = () => {
   const proses = async () => {
     console.log(kelas)
     
-    const cek = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/cekBayar/${id}`)
+    const cek = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/cekBayar/${id}`)
       if(cek.data === null){
     try {
       const data = {
@@ -73,7 +73,7 @@ const FormAddPembayaran = () => {
         nama_tagihan: namaTagihan,
         kelas: kelas,
       };
-      const res = await axios.post('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/pembayaran/midtrans', data);
+      const res = await axios.post(' https://74fb-119-235-221-26.ngrok-free.app/pembayaran/midtrans', data);
       setToken(res.data.token);
     } catch (error) {
       console.log(error);
@@ -92,7 +92,7 @@ const FormAddPembayaran = () => {
       window.snap.pay(token, {
         onSuccess: function (result) {
           try {
-            axios.post('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/pembayaran', {
+            axios.post(' https://74fb-119-235-221-26.ngrok-free.app/pembayaran', {
              tagihanId: idTagihan,
 
            });

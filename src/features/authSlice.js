@@ -14,7 +14,7 @@ export const LoginUser = createAsyncThunk(
   async (user, thunkAPI) => {
     try {
       const response = await axios.post(
-        "https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/login",
+        " https://74fb-119-235-221-26.ngrok-free.app/login",
         {
           email: user.email,
           password: user.password,
@@ -33,7 +33,7 @@ export const LoginUser = createAsyncThunk(
 export const getMe = createAsyncThunk("user/me", async (_, thunkAPI) => {
   try {
     const response = await axios.get(
-      "https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/me"
+      " https://74fb-119-235-221-26.ngrok-free.app/me"
     );
 
     return response.data;
@@ -47,7 +47,7 @@ export const getMe = createAsyncThunk("user/me", async (_, thunkAPI) => {
 
 export const LogOut = createAsyncThunk("user/LogOut", async () => {
   await axios.delete(
-    "https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/logout"
+    " https://74fb-119-235-221-26.ngrok-free.app/logout"
   );
 });
 

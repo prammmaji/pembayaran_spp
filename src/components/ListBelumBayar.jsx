@@ -15,7 +15,7 @@ const ListBelumBayar = () => {
     const navigate = useNavigate();
     const openModal = async () => {
         try {
-        const response = await axios.get('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan/all');
+        const response = await axios.get(' https://74fb-119-235-221-26.ngrok-free.app/tagihan/all');
         setTagihanList(response.data);
         } catch (error) {
         console.log('Error:', error);
@@ -45,11 +45,11 @@ const ListBelumBayar = () => {
         }, []);
     
     const getPembayaranList = async () => {
-      const response = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/belumBayar/${id}`);
+      const response = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/belumBayar/${id}`);
       setPembayaranList(response.data);
     } 
     const getTagihanList = async () => {
-        const response = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan/${id}`);
+        const response = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/tagihan/${id}`);
         setTagihanNama(response.data.nama_tagihan);
         setNominal(response.data.nominal);
     }

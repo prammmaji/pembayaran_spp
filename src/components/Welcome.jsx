@@ -19,7 +19,7 @@ const Welcome = () => {
     }, []);
   
     const getTagihanList = async () => {
-      const response = await axios.get('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan/aktif')
+      const response = await axios.get(' https://74fb-119-235-221-26.ngrok-free.app/tagihan/aktif')
       setTagihanList(response.data)
       if (response.data.length === 0) {
         setTagihanKosong('Tidak Ada Tagihan Untuk Anda. Terimakasih!');
@@ -27,7 +27,7 @@ const Welcome = () => {
     }
     const hitung = async () => {
       
-      const response = await axios.get('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/hitung')
+      const response = await axios.get(' https://74fb-119-235-221-26.ngrok-free.app/hitung')
       setJumlahTagihanAktif(response.data.jumlahTagihan)
       setJumlahSiswa(response.data.jumlahSiswa)
       setJumlahUser(response.data.jumlahUser)

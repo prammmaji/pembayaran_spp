@@ -15,7 +15,7 @@ const FormEditSiswa = () => {
   useEffect(() => {
     const getSiswaById = async () => {
       try {
-        const response = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/siswa/${id}`);
+        const response = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/siswa/${id}`);
         console.log(response.data)
         setNama(response.data[0].user.nama);
         setNomorInduk(response.data[0].nomor_induk);
@@ -41,7 +41,7 @@ const FormEditSiswa = () => {
       alamat
     };
     try {
-      const res = await axios.patch(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/siswa/${id}`, data);
+      const res = await axios.patch(` https://74fb-119-235-221-26.ngrok-free.app/siswa/${id}`, data);
       setMsg(res.data.msg);
       alert(res.data.msg);
       navigate('/siswa');

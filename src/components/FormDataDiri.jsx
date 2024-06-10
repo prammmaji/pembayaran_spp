@@ -16,7 +16,7 @@ const FormDataDiri = () => {
     // Cek apakah data siswa sudah ada berdasarkan ID akun yang login
     const checkSiswaData = async () => {
       try {
-        const res = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/siswa`);
+        const res = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/siswa`);
         if (res.data !== null) {
           // Jika data siswa sudah ada, tampilkan alert dan kembali ke halaman dashboard
           alert('Anda sudah mengisi data diri. Jika ada kesalahan, silahkan hubungi admin.');
@@ -32,7 +32,7 @@ const FormDataDiri = () => {
     const saveDataDiri = async (e) => {
         e.preventDefault();
         try {
-      await axios.post('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/siswa', {
+      await axios.post(' https://74fb-119-235-221-26.ngrok-free.app/siswa', {
         nomor_induk: nomor_induk,
         kelas: kelas,
         tgl_lahir:tanggal_lahir,

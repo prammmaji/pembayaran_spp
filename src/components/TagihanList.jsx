@@ -13,12 +13,12 @@ const TagihanList = () => {
     }, []);
   
     const getTagihanList = async () => {
-      const response = await axios.get('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan/all')
+      const response = await axios.get(' https://74fb-119-235-221-26.ngrok-free.app/tagihan/all')
       setTagihanList(response.data)
     }
   
     const deleteTagihan = async (id) => {
-      await axios.delete(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan/${id}`);
+      await axios.delete(` https://74fb-119-235-221-26.ngrok-free.app/tagihan/${id}`);
       getTagihanList();
     }
   return (

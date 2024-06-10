@@ -17,7 +17,7 @@ const ProfilePage = () => {
  
     const getUserByID = async () => {
       try {
-        const response = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/users/${id}`);
+        const response = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/users/${id}`);
         setNama(response.data.nama);
         setEmail(response.data.email);
       } catch (error) {
@@ -36,7 +36,7 @@ const ProfilePage = () => {
   const updateUser = async (e) => {
     e.preventDefault();
     try {
-     const  res = await axios.patch(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/users/${id}`, {
+     const  res = await axios.patch(` https://74fb-119-235-221-26.ngrok-free.app/users/${id}`, {
         nama: nama,
         email: email,
         password: password,

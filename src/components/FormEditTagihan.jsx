@@ -14,7 +14,7 @@ const FormEditTagihan = () => {
   useEffect(()=>{
     const getTagihanById = async () => {
       try {
-        const response = await axios.get(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan/${id}`);
+        const response = await axios.get(` https://74fb-119-235-221-26.ngrok-free.app/tagihan/${id}`);
         setTahunAjaran(response.data.tahun_ajaran)
         setNamaTagihan(response.data.nama_tagihan)
         setNominal(response.data.nominal);
@@ -32,7 +32,7 @@ const FormEditTagihan = () => {
   const updateTagihan = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.patch(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/tagihan/${id}`, {
+      const res = await axios.patch(` https://74fb-119-235-221-26.ngrok-free.app/tagihan/${id}`, {
         tahun_ajaran: tahun_ajaran,
         nama_tagihan: nama_tagihan,
         nominal: nominal,

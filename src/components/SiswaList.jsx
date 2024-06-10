@@ -12,12 +12,12 @@ const SiswaList = () => {
     }, []);
   
     const getSiswaList = async () => {
-      const response = await axios.get('https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/siswa')
+      const response = await axios.get(' https://74fb-119-235-221-26.ngrok-free.app/siswa')
       setSiswaList(response.data)
     }
   
     const deleteUser = async (userId) => {
-      await axios.delete(`https://1481-2a09-bac5-3a23-1cc8-00-2de-5.ngrok-free.app/siswa/${userId}`);
+      await axios.delete(` https://74fb-119-235-221-26.ngrok-free.app/siswa/${userId}`);
       getSiswaList();
     }
   return (
